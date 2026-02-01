@@ -1,0 +1,31 @@
+{
+  "name": "wootenberg-blocks/hero",
+  "title": "Hero",
+  "textdomain": "hero",
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "version": "1.0.0",
+  "category": "design",
+  "example": {},
+  "attributes": {
+    "align": {
+      "type": "string",
+      "default": "full"
+    },
+    "darkMode": {
+      "type": "boolean"
+    },
+    "direction": {
+      "type": "string",
+      "default": "up"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
